@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+*.egg-info/
+*.pyc
+runs/
+.pytest_cache/
+docs
+git_backup
+outlines
+slides
+.env.example

@@ -1,0 +1,19 @@
+[project]
+name = "ai-review-agent"
+version = "0.1.0"
+description = ""
+requires-python = ">=3.11"
+dependencies = [
+    "agno>=0.2.0",
+    "anthropic>=0.39.0",
+    "mcp>=1.0",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["part1", "part2", "part3", "part4", "part5", "mock_jira_mcp"]
